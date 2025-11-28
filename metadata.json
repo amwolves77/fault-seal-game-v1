@@ -1,0 +1,5 @@
+{
+  "name": "Fault Seal Challenge",
+  "description": "An interactive educational simulation for geologists to test fault seal integrity using stratigraphy, shale smear factors, and diagenetic controls.",
+  "requestFramePermissions": []
+}
